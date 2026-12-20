@@ -1,0 +1,29 @@
+{
+  "task": "regression",
+  "features": [
+    "n_bars",
+    "minutes_since_last_bar",
+    "vol_total",
+    "vol_last",
+    "vol_prev",
+    "vol_accel",
+    "ret_total",
+    "ret_last",
+    "ret_max_up",
+    "drawdown_from_high",
+    "range_mean",
+    "mcap_last",
+    "mcap_growth",
+    "curve_last",
+    "curve_first",
+    "curve_slope",
+    "curve_over100"
+  ],
+  "calibrator": null,
+  "name": "launch_T300_live_ev",
+  "T_seconds": 300,
+  "feature_set": "live",
+  "threshold_pred_ret": null,
+  "target": "net return of simulated bonding-curve trade, clipped to [-0.6, 2.0]",
+  "trained_on": "2026-07-04..2026-07-07 (train block only)"
+}

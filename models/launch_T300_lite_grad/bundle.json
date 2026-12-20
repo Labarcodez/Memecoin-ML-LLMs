@@ -1,0 +1,50 @@
+{
+  "task": "binary",
+  "features": [
+    "n_bars",
+    "minutes_since_last_bar",
+    "trades_total",
+    "trades_last",
+    "vol_total",
+    "vol_last",
+    "vol_prev",
+    "vol_accel",
+    "ret_total",
+    "ret_last",
+    "ret_max_up",
+    "drawdown_from_high",
+    "range_mean",
+    "mcap_last",
+    "mcap_growth",
+    "curve_last",
+    "curve_first",
+    "curve_slope",
+    "curve_over100"
+  ],
+  "calibrator": {
+    "a": 0.9041272260774701,
+    "b": -0.12014101251711015
+  },
+  "name": "launch_T300_lite_grad",
+  "T_seconds": 300,
+  "feature_set": "lite",
+  "trained_on": "2026-07-04..2026-07-07 (train block only)",
+  "calibrated_on": "validation block",
+  "dev_metrics_test": {
+    "n": 22367,
+    "positives": 367,
+    "base_rate": 0.01640810122054813,
+    "auc": 0.9577787961357443,
+    "pr_auc": 0.28788350145085817,
+    "precision@1%": 0.3901345291479821,
+    "lift@1%": 23.776945540743636,
+    "precision@2%": 0.319910514541387,
+    "lift@2%": 19.497107571518264,
+    "precision@5%": 0.2182468694096601,
+    "lift@5%": 13.301165471623616
+  },
+  "gate_threshold_p_grad": null,
+  "gate_note": "no score threshold had a positive mean net return on the validation block; no gate is recommended",
+  "version": "corpus-1",
+  "target": "graduates within 75 minutes of launch"
+}

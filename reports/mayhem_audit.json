@@ -1,0 +1,20 @@
+{
+  "cashback_only": {
+    "tokens": 50200.0,
+    "graduation_rate_ever": 0.005816733067729084,
+    "share_tokens_with_bar_below_half_launch_mcap": 0.0,
+    "share_tokens_with_vsol_below_30": 0.0
+  },
+  "mayhem": {
+    "tokens": 56616.0,
+    "graduation_rate_ever": 0.04011233573548113,
+    "share_tokens_with_bar_below_half_launch_mcap": 0.5972869860110216,
+    "share_tokens_with_vsol_below_30": 0.7434824077999153
+  },
+  "standard": {
+    "tokens": 82175.0,
+    "graduation_rate_ever": 0.009066017645269242,
+    "share_tokens_with_bar_below_half_launch_mcap": 0.0,
+    "share_tokens_with_vsol_below_30": 0.0
+  }
+}

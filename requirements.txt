@@ -1,0 +1,7 @@
+-r requirements-live.txt
+scipy>=1.11
+torch>=2.3
+transformers>=4.40
+safetensors>=0.4
+huggingface_hub>=0.23
+pytest>=8

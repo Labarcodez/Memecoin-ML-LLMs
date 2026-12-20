@@ -1,0 +1,21 @@
+{
+  "split": "val, T=120",
+  "lite_baseline": 0.9080475421135994,
+  "lite + creator": 0.9140177568279462,
+  "lite + dev": 0.9151167883302497,
+  "lite + flow": 0.9181015846334353,
+  "lite + meta": 0.9085694907050847,
+  "lite + HOLDER (leaky, excluded)": 0.9971239170655416,
+  "shipped full features (leaky fields removed)": 0.9249880088687713,
+  "full + leaky fields (do not use)": 0.9970848020265791,
+  "initial_holder_count_by_outcome": {
+    "non_graduates": {
+      "median": 4.0,
+      "p90": 19.0
+    },
+    "graduates": {
+      "median": 20.0,
+      "p90": 20.0
+    }
+  }
+}

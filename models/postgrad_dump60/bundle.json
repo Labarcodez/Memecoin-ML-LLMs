@@ -1,0 +1,52 @@
+{
+  "task": "binary",
+  "features": [
+    "age_min",
+    "ret_since_grad",
+    "price_change_5m",
+    "price_change_1h",
+    "liquidity_usd",
+    "liq_ratio_first",
+    "volume_5m",
+    "volume_1h",
+    "vol5_over_liq",
+    "buys_5m",
+    "sells_5m",
+    "buy_ratio_5m",
+    "buys_1h",
+    "sells_1h",
+    "buy_pressure_1h",
+    "market_cap_usd",
+    "liq_over_mcap",
+    "max_dd_so_far",
+    "price_vs_peak",
+    "s2g",
+    "dev_buy_pct",
+    "creator_past_tokens",
+    "creator_past_rugs",
+    "initial_buy_sol",
+    "is_mayhem",
+    "is_cashback"
+  ],
+  "calibrator": {
+    "a": 0.9915284961538323,
+    "b": 0.21062585142489415
+  },
+  "name": "postgrad_dump60",
+  "dump_threshold": 0.8,
+  "dev_metrics_test": {
+    "n": 9511,
+    "positives": 3980,
+    "base_rate": 0.4184628325097256,
+    "auc": 0.8672113959782641,
+    "pr_auc": 0.7915502104465506,
+    "precision@1%": 0.9263157894736842,
+    "lift@1%": 2.213615445649299,
+    "precision@2%": 0.8947368421052632,
+    "lift@2%": 2.1381512827294364,
+    "precision@5%": 0.8652631578947368,
+    "lift@5%": 2.0677180640042314
+  },
+  "version": "corpus-1",
+  "calibrated_on": "validation block"
+}

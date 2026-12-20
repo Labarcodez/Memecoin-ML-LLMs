@@ -1,0 +1,53 @@
+{
+  "task": "binary",
+  "features": [
+    "age_min",
+    "ret_since_grad",
+    "price_change_5m",
+    "price_change_1h",
+    "liquidity_usd",
+    "liq_ratio_first",
+    "volume_5m",
+    "volume_1h",
+    "vol5_over_liq",
+    "buys_5m",
+    "sells_5m",
+    "buy_ratio_5m",
+    "buys_1h",
+    "sells_1h",
+    "buy_pressure_1h",
+    "market_cap_usd",
+    "liq_over_mcap",
+    "max_dd_so_far",
+    "price_vs_peak",
+    "s2g",
+    "dev_buy_pct",
+    "creator_past_tokens",
+    "creator_past_rugs",
+    "initial_buy_sol",
+    "is_mayhem",
+    "is_cashback"
+  ],
+  "calibrator": {
+    "a": 1.1872480983817333,
+    "b": 0.2751341427137036
+  },
+  "name": "postgrad_fail",
+  "checkpoint_s": 300,
+  "dev_metrics_test": {
+    "n": 873,
+    "positives": 350,
+    "base_rate": 0.4009163802978236,
+    "auc": 0.7969079486479105,
+    "pr_auc": 0.6548374040265528,
+    "precision@1%": 0.625,
+    "lift@1%": 1.5589285714285714,
+    "precision@2%": 0.7058823529411765,
+    "lift@2%": 1.7606722689075631,
+    "precision@5%": 0.7441860465116279,
+    "lift@5%": 1.8562126245847175
+  },
+  "version": "corpus-1",
+  "target": "price at +60 min is >=50% below the checkpoint price (forward-only labels)",
+  "calibrated_on": "validation block"
+}

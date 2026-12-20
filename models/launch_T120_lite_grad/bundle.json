@@ -1,0 +1,50 @@
+{
+  "task": "binary",
+  "features": [
+    "n_bars",
+    "minutes_since_last_bar",
+    "trades_total",
+    "trades_last",
+    "vol_total",
+    "vol_last",
+    "vol_prev",
+    "vol_accel",
+    "ret_total",
+    "ret_last",
+    "ret_max_up",
+    "drawdown_from_high",
+    "range_mean",
+    "mcap_last",
+    "mcap_growth",
+    "curve_last",
+    "curve_first",
+    "curve_slope",
+    "curve_over100"
+  ],
+  "calibrator": {
+    "a": 1.0103829617102205,
+    "b": 0.1295699709645608
+  },
+  "name": "launch_T120_lite_grad",
+  "T_seconds": 120,
+  "feature_set": "lite",
+  "trained_on": "2026-07-04..2026-07-07 (train block only)",
+  "calibrated_on": "validation block",
+  "dev_metrics_test": {
+    "n": 21811,
+    "positives": 568,
+    "base_rate": 0.02604190546054743,
+    "auc": 0.9036747730652617,
+    "pr_auc": 0.20424093177643798,
+    "precision@1%": 0.3211009174311927,
+    "lift@1%": 12.330162165654478,
+    "precision@2%": 0.2775229357798165,
+    "lift@2%": 10.65678301460137,
+    "precision@5%": 0.1889908256880734,
+    "lift@5%": 7.257181160356636
+  },
+  "gate_threshold_p_grad": null,
+  "gate_note": "no score threshold had a positive mean net return on the validation block; no gate is recommended",
+  "version": "corpus-1",
+  "target": "graduates within 75 minutes of launch"
+}

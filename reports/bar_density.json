@@ -1,0 +1,6 @@
+{
+  "bars": 3060229,
+  "tokens": 188991,
+  "tokens_with_gap_ge_dead_tape_min": 1,
+  "dead_tape_min": 4
+}

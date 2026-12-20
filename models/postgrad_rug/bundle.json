@@ -1,0 +1,53 @@
+{
+  "task": "binary",
+  "features": [
+    "age_min",
+    "ret_since_grad",
+    "price_change_5m",
+    "price_change_1h",
+    "liquidity_usd",
+    "liq_ratio_first",
+    "volume_5m",
+    "volume_1h",
+    "vol5_over_liq",
+    "buys_5m",
+    "sells_5m",
+    "buy_ratio_5m",
+    "buys_1h",
+    "sells_1h",
+    "buy_pressure_1h",
+    "market_cap_usd",
+    "liq_over_mcap",
+    "max_dd_so_far",
+    "price_vs_peak",
+    "s2g",
+    "dev_buy_pct",
+    "creator_past_tokens",
+    "creator_past_rugs",
+    "initial_buy_sol",
+    "is_mayhem",
+    "is_cashback"
+  ],
+  "calibrator": {
+    "a": 1.0532058739901058,
+    "b": 0.14786968021767127
+  },
+  "name": "postgrad_rug",
+  "checkpoint_s": 300,
+  "dev_metrics_test": {
+    "n": 873,
+    "positives": 188,
+    "base_rate": 0.21534936998854526,
+    "auc": 0.8692343531604286,
+    "pr_auc": 0.5796878065946386,
+    "precision@1%": 0.875,
+    "lift@1%": 4.063164893617021,
+    "precision@2%": 0.8823529411764706,
+    "lift@2%": 4.097309136420526,
+    "precision@5%": 0.5581395348837209,
+    "lift@5%": 2.5917862444334485
+  },
+  "version": "corpus-1",
+  "target": "price or liquidity falls >=80% below the checkpoint level at some point in the next 60 min (forward-only labels)",
+  "calibrated_on": "validation block"
+}

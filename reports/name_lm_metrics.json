@@ -1,0 +1,23 @@
+{
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "train_rows": 23205,
+  "train_positives": 1105,
+  "epochs": 2,
+  "metrics": {
+    "val": {
+      "n": 46376,
+      "positives": 848,
+      "auc": 0.6260968395356123,
+      "pr_auc": 0.03432444507330184,
+      "base_rate": 0.018285319993099878
+    },
+    "test": {
+      "n": 41042,
+      "positives": 792,
+      "auc": 0.5927062550975595,
+      "pr_auc": 0.024458922650261054,
+      "base_rate": 0.019297305199551678
+    }
+  },
+  "task": "P(graduate | name, symbol); trained on launches from the post-outage window (see mememl/config.py), train block only"
+}
