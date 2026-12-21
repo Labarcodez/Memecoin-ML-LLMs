@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T05:43:38Z",
+  "updated": "2026-12-21T15:27:39Z",
   "cycles": [
     {
-      "time": "2026-12-21T05:43:38Z",
+      "time": "2026-12-21T15:27:39Z",
       "T": 120,
       "action": "none",
-      "n_examples_raw": 24,
-      "n_examples": 24,
+      "n_examples_raw": 50,
+      "n_examples": 45,
       "n_positives": 0,
       "champion": "corpus-1",
       "drift": {
@@ -33,16 +33,16 @@
         "legacy_reference": false,
         "base_rate_live": 0.0,
         "base_rate_reference": 0.01839659178931061,
-        "n": 24
+        "n": 45
       },
       "reason": "waiting for data (need >= 1500 examples and >= 40 positives)"
     },
     {
-      "time": "2026-12-21T05:43:38Z",
+      "time": "2026-12-21T15:27:39Z",
       "T": 300,
       "action": "none",
-      "n_examples_raw": 24,
-      "n_examples": 24,
+      "n_examples_raw": 50,
+      "n_examples": 47,
       "n_positives": 0,
       "champion": "corpus-1",
       "drift": {
@@ -69,7 +69,7 @@
         "legacy_reference": false,
         "base_rate_live": 0.0,
         "base_rate_reference": 0.011504191886913042,
-        "n": 24
+        "n": 47
       },
       "reason": "waiting for data (need >= 1500 examples and >= 40 positives)"
     }
@@ -77,12 +77,12 @@
   "live_paper": [
     {
       "T": 120,
-      "n": 24,
+      "n": 45,
       "auc_live": null
     },
     {
       "T": 300,
-      "n": 24,
+      "n": 47,
       "auc_live": null
     }
   ]
