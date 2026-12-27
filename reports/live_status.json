@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-27T13:21:27Z",
+  "updated": "2026-12-27T22:19:08Z",
   "cycles": [
     {
-      "time": "2026-12-27T13:21:27Z",
+      "time": "2026-12-27T22:19:08Z",
       "T": 120,
       "action": "none",
-      "n_examples_raw": 631,
-      "n_examples": 546,
-      "n_positives": 8,
+      "n_examples_raw": 680,
+      "n_examples": 588,
+      "n_positives": 9,
       "champion": "corpus-1",
       "drift": {
         "psi": {
           "n_bars": 0.001381606110191047,
           "minutes_since_last_bar": 0.0,
-          "vol_total": 0.22817478729811755,
-          "vol_last": 0.22817478729811755,
+          "vol_total": 0.22540117563396997,
+          "vol_last": 0.22540117563396997,
           "vol_prev": 0.0,
-          "vol_accel": 0.22817478729811755,
-          "ret_total": 0.2899270306429641,
-          "ret_last": 0.48034498625208377,
-          "ret_max_up": 0.09484432388292023,
-          "drawdown_from_high": 0.15177868934431793,
-          "range_mean": 0.27014272015892277,
-          "mcap_last": 0.8651095602191097,
-          "mcap_growth": 0.3630168235485296,
-          "curve_last": 0.7704790286319216,
-          "curve_first": 0.40941235667150067,
-          "curve_slope": 0.2902651248580739,
+          "vol_accel": 0.22540117563396997,
+          "ret_total": 0.2891846658740912,
+          "ret_last": 0.48084020285559353,
+          "ret_max_up": 0.10670502583340252,
+          "drawdown_from_high": 0.14899220553753634,
+          "range_mean": 0.2776819904974116,
+          "mcap_last": 0.8645150576950591,
+          "mcap_growth": 0.3768992378790712,
+          "curve_last": 0.7773016469272926,
+          "curve_first": 0.40592085323996496,
+          "curve_slope": 0.3072569954594829,
           "curve_over100": 0.0
         },
-        "max_psi": 0.8651095602191097,
+        "max_psi": 0.8645150576950591,
         "legacy_reference": false,
-        "base_rate_live": 0.014652014652014652,
+        "base_rate_live": 0.015306122448979591,
         "base_rate_reference": 0.01839659178931061,
-        "n": 546
+        "n": 588
       },
       "reason": "waiting for data (need >= 1500 examples and >= 40 positives)"
     },
     {
-      "time": "2026-12-27T13:21:27Z",
+      "time": "2026-12-27T22:19:08Z",
       "T": 300,
       "action": "none",
-      "n_examples_raw": 627,
-      "n_examples": 553,
-      "n_positives": 4,
+      "n_examples_raw": 676,
+      "n_examples": 595,
+      "n_positives": 5,
       "champion": "corpus-1",
       "drift": {
         "psi": {
           "n_bars": 0.0084456334831314,
           "minutes_since_last_bar": 0.0,
-          "vol_total": 0.2044395523779162,
-          "vol_last": 0.06083809381565308,
-          "vol_prev": 0.23845268378886483,
-          "vol_accel": 0.10347325908122809,
-          "ret_total": 0.3263990083079684,
-          "ret_last": 0.013689544726064783,
-          "ret_max_up": 0.13322279980439167,
-          "drawdown_from_high": 0.1247774576375128,
-          "range_mean": 0.3097725739520531,
-          "mcap_last": 1.7107591354700287,
-          "mcap_growth": 0.3839289764769552,
-          "curve_last": 1.1449457877184326,
-          "curve_first": 0.4179742312935911,
-          "curve_slope": 0.356228605599172,
+          "vol_total": 0.1996268987940057,
+          "vol_last": 0.060039891092248596,
+          "vol_prev": 0.22342727400553908,
+          "vol_accel": 0.10420844073027638,
+          "ret_total": 0.3341115296701564,
+          "ret_last": 0.01367415022350496,
+          "ret_max_up": 0.14410805969206164,
+          "drawdown_from_high": 0.13066580936997227,
+          "range_mean": 0.3182391044431376,
+          "mcap_last": 1.7150558234777156,
+          "mcap_growth": 0.40374853939209476,
+          "curve_last": 1.1762710081090446,
+          "curve_first": 0.4172357055040867,
+          "curve_slope": 0.3722914885904325,
           "curve_over100": 0.0
         },
-        "max_psi": 1.7107591354700287,
+        "max_psi": 1.7150558234777156,
         "legacy_reference": false,
-        "base_rate_live": 0.007233273056057866,
+        "base_rate_live": 0.008403361344537815,
         "base_rate_reference": 0.011504191886913042,
-        "n": 553
+        "n": 595
       },
       "reason": "waiting for data (need >= 1500 examples and >= 40 positives)"
     }
@@ -77,13 +77,13 @@
   "live_paper": [
     {
       "T": 120,
-      "n": 546,
-      "auc_live": 0.7070167286245354
+      "n": 588,
+      "auc_live": 0.7209748608712339
     },
     {
       "T": 300,
-      "n": 553,
-      "auc_live": 0.854735883424408
+      "n": 595,
+      "auc_live": 0.8806779661016949
     }
   ]
 }
